@@ -1,0 +1,7 @@
+#contacts, #works { scroll-margin-top: 76px; }
+.s-hero__img img { object-position: center; }
+.s-actions { flex-wrap: wrap; }
+.sun-branch .sun-buttons:last-child { margin-bottom: 0; }
+.sun-prices .s-board__dots { min-width: 0; }
+.sun-prices .s-board__name { overflow-wrap: anywhere; }
+.sun-prices .s-board__price { flex: none; }
