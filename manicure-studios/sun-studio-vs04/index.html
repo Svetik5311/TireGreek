@@ -1,0 +1,565 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sun Studio — студия маникюра и педикюра</title>
+<meta name="description" content="От однотонного покрытия до дизайна. Посмотрите работы студии и выберите услугу.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sun Studio — студия маникюра и педикюра">
+<meta property="og:description" content="От однотонного покрытия до дизайна. Посмотрите работы студии и выберите услугу.">
+<meta property="og:image" content="assets/gallery/01.webp">
+<link rel="preload" as="image" href="assets/gallery/01.webp" fetchpriority="high">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect x=%276%27 y=%276%27 width=%2720%27 height=%2720%27 rx=%275%27 fill=%27%23c8553d%27/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/tenor-sans-400-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/onest-400-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face { font-family: "Onest"; font-style: normal; font-weight: 400; font-display: swap; src: url("assets/fonts/onest-400-cyrillic.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Onest"; font-style: normal; font-weight: 400; font-display: swap; src: url("assets/fonts/onest-400-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Onest"; font-style: normal; font-weight: 500; font-display: swap; src: url("assets/fonts/onest-500-cyrillic.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Onest"; font-style: normal; font-weight: 500; font-display: swap; src: url("assets/fonts/onest-500-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Onest"; font-style: normal; font-weight: 600; font-display: swap; src: url("assets/fonts/onest-600-cyrillic.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Onest"; font-style: normal; font-weight: 600; font-display: swap; src: url("assets/fonts/onest-600-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Tenor Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("assets/fonts/tenor-sans-400-cyrillic.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Tenor Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("assets/fonts/tenor-sans-400-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+:root { --c-canvas: #f6f2ec; --c-surface: #ffffff; --c-ink: #1f1c1a; --c-ink-soft: #615a53; --c-accent: #c8553d; --c-accent-ink: #fff8f3; --c-accent-deep: #a8432d; --f-display: "Tenor Sans", "Georgia", serif; --f-text: "Onest", "Segoe UI", system-ui, sans-serif; --h1k: 1; }
+</style>
+<link rel="stylesheet" href="style-prod.css">
+<link rel="stylesheet" href="galleries.css">
+<link rel="stylesheet" href="sun.css">
+<link rel="stylesheet" href="vibe.css">
+<style>
+  /* ---- шрифты: свои файлы, cyrillic + latin, swap ------------------------ */
+  @font-face { font-family: "Onest"; font-style: normal; font-weight: 400; font-display: swap; src: url("assets/fonts/onest-400-cyrillic.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+  @font-face { font-family: "Onest"; font-style: normal; font-weight: 400; font-display: swap; src: url("assets/fonts/onest-400-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  @font-face { font-family: "Onest"; font-style: normal; font-weight: 500; font-display: swap; src: url("assets/fonts/onest-500-cyrillic.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+  @font-face { font-family: "Onest"; font-style: normal; font-weight: 500; font-display: swap; src: url("assets/fonts/onest-500-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  @font-face { font-family: "Onest"; font-style: normal; font-weight: 600; font-display: swap; src: url("assets/fonts/onest-600-cyrillic.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+  @font-face { font-family: "Onest"; font-style: normal; font-weight: 600; font-display: swap; src: url("assets/fonts/onest-600-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  @font-face { font-family: "Tenor Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("assets/fonts/tenor-sans-400-cyrillic.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+  @font-face { font-family: "Tenor Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("assets/fonts/tenor-sans-400-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+  html, body { margin: 0; background: #f6f2ec; }
+
+  /* ---- тема: шесть цветов, два шрифта ------------------------------------ */
+  .v-page {
+    --v-canvas: #f6f2ec; --v-surface: #ffffff;
+    --v-ink: #1f1c1a; --v-ink-soft: #615a53;          /* 6,1:1 на бежевом */
+    --v-accent: #c8553d; --v-accent-ink: #fff8f3;
+    --v-accent-deep: #a8432d;                           /* акцент для мелкого текста */
+    --v-font-display: "Tenor Sans", "Georgia", serif;
+    --v-font-text: "Onest", "Segoe UI", system-ui, sans-serif;
+    --v-shadow-color: 78 52 36;
+    --v-e1: 0 1px 2px rgb(var(--v-shadow-color) / .08), 0 8px 22px rgb(var(--v-shadow-color) / .10);
+    --v-e2: 0 2px 6px rgb(var(--v-shadow-color) / .10), 0 22px 54px rgb(var(--v-shadow-color) / .16);
+    --v-radius: 10px;
+    --v-track-tight: -0.01em;
+    /* мелкие кегли не ниже 13 и 15 px */
+    --v-t-xs: clamp(0.8125rem, 0.79rem + 0.15vw, 0.85rem);
+    --v-t-sm: clamp(0.9375rem, 0.9rem + 0.2vw, 1rem);
+  }
+  /* Tenor Sans существует только в 400: дисплей без искусственной жирности */
+  .nd { font-weight: 400; letter-spacing: -0.01em; }
+  .nd--xl { font-size: var(--v-t-3xl); line-height: 1.02; }
+  .nd--lg { font-size: var(--v-t-2xl); line-height: 1.08; }
+  .nd--md { font-size: var(--v-t-xl); line-height: 1.14; }
+  .nd--sm { font-size: var(--v-t-lg); line-height: 1.2; }
+  @media (max-width: 700px) { .nd--xl { font-size: var(--v-t-2xl); } .nd--lg { font-size: var(--v-t-xl); } }
+  .nowrap { white-space: nowrap; }
+  .only-touch { display: none; }
+
+  /* ---- шапка: марка, индекс, одна кнопка. Сплошная подложка с размытием --- */
+  .bar { position: fixed; inset: 0 0 auto 0; z-index: 30; display: flex; align-items: center; justify-content: space-between; gap: var(--v-4);
+    padding: var(--v-3) var(--v-gutter);
+    background: rgb(246 242 236 / .88); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--v-hair); }
+  .bar__mark { font-family: var(--v-font-display); font-size: var(--v-t-base); letter-spacing: .01em; text-decoration: none; display: inline-flex; align-items: center; gap: .5em; white-space: nowrap; }
+  .bar__mark i { width: .5em; height: .5em; border-radius: 50%; background: var(--v-accent); display: inline-block; flex: none; }
+  .index { display: flex; gap: var(--v-6); font-size: var(--v-t-sm); }
+  .index a { text-decoration: none; color: var(--v-ink-soft); display: inline-flex; align-items: baseline; gap: .45em; padding-block: .3em; transition: color .16s var(--v-ease-out); }
+  .index a small { font-size: var(--v-t-xs); font-variant-numeric: tabular-nums; color: var(--v-accent-deep); letter-spacing: .06em; }
+  @media (hover: hover) and (pointer: fine) { .index a:hover { color: var(--v-ink); } }
+  .bar .v-btn { padding: .75em 1.3em; }
+  @media (max-width: 860px) {
+    .index { gap: var(--v-4); font-size: var(--v-t-xs); }
+    .index a small, .index a[data-top] { display: none; }
+    .bar .v-btn { padding: .65em 1em; }
+  }
+  @media (max-width: 600px) {
+    .bar__mark span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+    .bar__mark i { width: .6rem; height: .6rem; }
+    .index { gap: var(--v-3); }
+    .index a[data-long] { display: none; }
+    .only-touch { display: inline; }
+  }
+
+  /* ---- акт 1 · лента работ ---------------------------------------------------- */
+  .gal { display: flex; flex-direction: column; justify-content: center; height: 100%; padding-top: 4.5rem; }
+  .gal__rail { padding-inline: var(--v-gutter); align-items: flex-start; gap: clamp(1rem, 2.5vw, 2.5rem); }
+  .gal__intro { flex: none; width: clamp(18rem, 28vw, 27rem); padding-top: clamp(.5rem, 4vh, 3rem); padding-right: var(--v-6); }
+  .gal__intro .v-label { display: block; margin-bottom: var(--v-5); }
+  .gal__intro h1 { font-size: clamp(1.9rem, 1.1rem + 1.9vw, 2.7rem); line-height: 1.08; }
+  .gal__intro p { margin-top: var(--v-5); color: var(--v-ink-soft); max-width: 30ch; text-wrap: pretty; }
+  .gal__price { margin-top: var(--v-4); font-size: var(--v-t-sm); color: var(--v-ink); display: flex; flex-wrap: wrap; gap: .3em .6em; align-items: baseline; }
+  .gal__intro .gal__price { color: var(--v-ink); }
+  .gal__price b { font-family: var(--v-font-display); font-weight: 400; font-size: var(--v-t-lg); color: var(--v-accent-deep); white-space: nowrap; }
+  .gal__intro .v-btn { margin-top: var(--v-6); }
+
+  .work { flex: none; width: min(clamp(240px, 30vw, 400px), calc((100svh - 15rem) * .75)); }
+  .work__card { display: block; background: var(--v-surface); border-radius: var(--v-radius); overflow: hidden; box-shadow: var(--v-e1); cursor: zoom-in; }
+  .work__card img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
+  /* подпись – факт, она есть всегда; активная отличается номером и полной плотностью */
+  .work__cap { display: grid; grid-template-columns: auto 1fr; gap: var(--v-1) var(--v-4); padding: var(--v-4) 0 0; opacity: .7; transition: opacity .32s var(--v-ease-out); }
+  .work.is-near .work__cap { opacity: 1; }
+  @media (hover: hover) and (pointer: fine) { .work:hover .work__cap { opacity: 1; } }
+  .work__num { font-size: var(--v-t-xs); letter-spacing: var(--v-track-wide); color: var(--v-accent-deep); font-variant-numeric: tabular-nums; padding-top: .25em; }
+  .work__cap h3 { font-family: var(--v-font-display); font-weight: 400; font-size: var(--v-t-lg); letter-spacing: -0.005em; }
+  .work__cap p { grid-column: 2; color: var(--v-ink); font-size: var(--v-t-sm); }
+  .work__cap p span { color: var(--v-ink-soft); }
+
+  /* фирменный ход: линия-указатель над лентой; заполнение от --gal-p (свой JS) */
+  .pointer { position: absolute; z-index: 4; left: var(--v-gutter); right: var(--v-gutter); top: clamp(4.6rem, 10vh, 6.5rem);
+    display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: var(--v-4); font-size: var(--v-t-xs); letter-spacing: var(--v-track-wide); text-transform: uppercase; color: var(--v-ink-soft); }
+  .pointer__num { font-variant-numeric: tabular-nums; color: var(--v-ink); }
+  .pointer__num i { font-style: normal; color: var(--v-ink-soft); }
+  .pointer__line { position: relative; height: 1px; background: var(--v-hair-strong); }
+  .pointer__line b { position: absolute; left: 0; top: 0; height: 100%; width: calc(var(--gal-p, 0) * 100%); background: var(--v-accent); }
+  .pointer__line s { position: absolute; top: -3px; left: calc(var(--gal-p, 0) * 100%); width: 7px; height: 7px; margin-left: -3px; border-radius: 50%; background: var(--v-accent); text-decoration: none; }
+  .pointer__name { color: var(--v-ink); }
+  @media (max-width: 860px) {
+    .gal { padding-top: 5rem; }
+    .gal__intro { width: 56vw; padding-top: 0; padding-right: var(--v-3); }
+    .gal__intro h1 { font-size: var(--v-t-xl); }
+    .work { width: min(78vw, calc((100svh - 14rem) * .75)); }
+    .pointer { top: 4.4rem; gap: var(--v-3); }
+  }
+  /* Тач: движок делает сцену горизонтальной прокруткой пальцем. Свой JS выносит вводную
+     карточку и указатель над ленту (класс gal--touch), лента начинается с работы 01 целиком. */
+  @media (pointer: coarse) {
+    .gal--touch { padding-top: 5rem; padding-bottom: var(--v-2); }
+    .gal--touch .gal__intro { width: auto; max-width: 36rem; padding: 0 var(--v-gutter); margin-bottom: var(--v-5); }
+    .gal--touch .gal__intro p { display: none; }
+    .gal--touch .gal__intro .gal__price { display: flex; margin-top: var(--v-3); }
+    .gal--touch .gal__intro .v-btn { margin-top: 1.25rem; }
+    .gal--touch .pointer { position: static; margin: 0 var(--v-gutter) var(--v-4); }
+    .gal--touch .gal { height: auto; padding-top: 0; display: block; }
+    .gal--touch [data-v-stage] { scroll-padding-inline: var(--v-gutter); }
+    .gal--touch .work { width: min(62vw, 21rem); }
+    .gal--touch .work__cap h3 { font-size: var(--v-t-base); }
+  }
+
+  /* ---- акт 2 · услуги и цены: строки с линиями ------------------------------- */
+  .services { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); grid-template-rows: auto 1fr; gap: var(--v-8) var(--v-9); align-items: start; }
+  .services__head { grid-column: 1; grid-row: 1; }
+  .services__fig { grid-column: 1; grid-row: 2; width: min(100%, 20rem); border-radius: var(--v-radius); overflow: hidden; box-shadow: var(--v-e1); background: var(--v-surface); }
+  .services__fig img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
+  .services__fig figcaption { padding: var(--v-3) var(--v-4) var(--v-4); font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+  .services__fig figcaption b { color: var(--v-ink); font-weight: 500; }
+  .services__list { grid-column: 2; grid-row: 1 / span 2; }
+  .services__head .v-label { display: block; margin-bottom: var(--v-5); }
+  .services__head p { margin-top: var(--v-5); color: var(--v-ink-soft); max-width: 34ch; }
+  .terms { margin-top: var(--v-7); display: grid; gap: var(--v-3); font-size: var(--v-t-sm); }
+  .terms li { display: grid; grid-template-columns: auto 1fr; gap: var(--v-3); align-items: baseline; }
+  .terms li::before { content: ""; width: 1.4rem; height: 1px; background: var(--v-accent); align-self: center; }
+  .terms b { font-weight: 600; }
+  .rows li { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: var(--v-1) var(--v-6); align-items: baseline; padding: var(--v-5) 0; border-top: 1px solid var(--v-hair); }
+  .rows li:last-child { border-bottom: 1px solid var(--v-hair); }
+  .rows h3 { grid-row: 1; grid-column: 1; font-family: var(--v-font-display); font-weight: 400; font-size: var(--v-t-lg); letter-spacing: -0.005em; }
+  .rows p { grid-row: 2; grid-column: 1; color: var(--v-ink-soft); font-size: var(--v-t-sm); max-width: 44ch; }
+  .rows .time { grid-row: 1; grid-column: 2; color: var(--v-ink-soft); font-size: var(--v-t-sm); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .rows .price { grid-row: 1; grid-column: 3; font-family: var(--v-font-display); font-size: var(--v-t-lg); color: var(--v-accent-deep); white-space: nowrap; min-width: 6.5ch; text-align: right; }
+  .rows .free { color: var(--v-ink); font-weight: 500; }
+  /* промежуточный призыв: та же кнопка, рядом одна строка-факт */
+  .cta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--v-4) var(--v-5); margin-top: var(--v-7); }
+  .cta span { color: var(--v-ink-soft); font-size: var(--v-t-sm); max-width: 34ch; text-wrap: pretty; }
+  @media (max-width: 860px) {
+    .services { grid-template-columns: 1fr; grid-template-rows: none; gap: var(--v-7); }
+    .services__head, .services__list, .services__fig { grid-column: 1; grid-row: auto; }
+    .services__fig { width: min(100%, 17rem); }
+    .rows li { grid-template-columns: minmax(0, 1fr) auto; }
+    .rows .time { grid-row: 2; grid-column: 1; }
+    .rows p { grid-row: 3; }
+    .rows .price { grid-column: 2; font-size: var(--v-t-base); }
+  }
+
+  /* ---- акт 3 · стерильность ---------------------------------------------------- */
+  .clean { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: var(--v-8) var(--v-9); align-items: center; }
+  .clean__fig { border-radius: var(--v-radius); overflow: hidden; box-shadow: var(--v-e2); aspect-ratio: 16 / 10; background: var(--v-surface); }
+  .clean__fig img { width: 100%; height: 100%; object-fit: cover; }
+  .clean__copy .v-label { display: block; margin-bottom: var(--v-5); }
+  .facts { margin-top: var(--v-6); }
+  .facts li { padding: var(--v-4) 0; border-top: 1px solid var(--v-hair); display: grid; gap: var(--v-1); }
+  .facts li:last-child { border-bottom: 1px solid var(--v-hair); }
+  .facts b { font-weight: 500; }
+  .facts span { color: var(--v-ink-soft); font-size: var(--v-t-sm); }
+  @media (max-width: 860px) { .clean { grid-template-columns: 1fr; gap: var(--v-6); } .clean__fig { aspect-ratio: 16 / 11; } }
+
+  /* ---- акт 4 · мастер ------------------------------------------------------------ */
+  .master { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .8fr); gap: var(--v-8) var(--v-9); align-items: center; }
+  .master__copy .v-label { display: block; margin-bottom: var(--v-5); }
+  .lines { margin-top: var(--v-6); max-width: 46ch; }
+  .lines p { padding: var(--v-4) 0; border-top: 1px solid var(--v-hair); text-wrap: pretty; }
+  .lines p:last-child { border-bottom: 1px solid var(--v-hair); }
+  .master__fig { position: relative; border-radius: var(--v-radius); overflow: hidden; box-shadow: var(--v-e2); aspect-ratio: 3 / 4; background: var(--v-surface); max-width: 30rem; justify-self: end; width: 100%; }
+  .master__fig img { width: 100%; height: 100%; object-fit: cover; }
+  /* скрим только на нижней трети, под подписью; верх кадра без высветления */
+  .master__fig .v-scrim { top: auto; height: 42%; }
+  .master__fig figcaption { position: absolute; z-index: 3; left: var(--v-5); right: var(--v-5); bottom: var(--v-5); display: grid; gap: .2em; }
+  .master__fig figcaption b { font-family: var(--v-font-display); font-weight: 400; font-size: var(--v-t-lg); }
+  .master__fig figcaption span { color: var(--v-ink-soft); font-size: var(--v-t-sm); }
+  .master__fig figcaption .fact { color: var(--v-ink); }
+  @media (max-width: 860px) { .master { grid-template-columns: 1fr; gap: var(--v-6); } .master__fig { justify-self: start; max-width: 24rem; } }
+
+  /* ---- акт 5 · отзывы с Яндекс.Карт (честные слоты) ------------------------------ */
+  @property --r { syntax: "<number>"; inherits: false; initial-value: 0; }
+  .reviews__head { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--v-6) var(--v-8); align-items: end; margin-bottom: var(--v-7); }
+  .reviews__head .v-label { display: block; margin-bottom: var(--v-5); }
+  .reviews__rating { display: grid; grid-template-columns: auto auto; gap: var(--v-1) var(--v-4); align-items: center; font-size: var(--v-t-sm); }
+  .reviews__num { grid-row: 1 / span 2; font-family: var(--v-font-display); font-size: var(--v-t-xl); line-height: 1; color: var(--v-ink); }
+  .reviews__rating a { color: var(--v-ink); }
+  /* звёзды без картинок: пять фигур, заливка по --r (0..5) */
+  .reviews__stars { --size: 1.1rem; display: inline-block; width: calc(var(--size) * 5); height: var(--size);
+    background: linear-gradient(90deg, var(--v-accent) calc(var(--r, 0) / 5 * 100%), var(--v-hair-strong) 0);
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z'/%3E%3C/svg%3E") 0 0 / var(--size) var(--size) repeat-x;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z'/%3E%3C/svg%3E") 0 0 / var(--size) var(--size) repeat-x; }
+  .reviews__stars--sm { --size: .8rem; vertical-align: middle; }
+  .reviews__list { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: var(--v-6); align-items: start; }
+  .reviews__item { padding-top: var(--v-5); border-top: 1px solid var(--v-hair); }
+  .reviews__item--big .reviews__text { font-family: var(--v-font-display); font-size: var(--v-t-lg); line-height: 1.4; }
+  .reviews__text { text-wrap: pretty; }
+  .reviews__meta { margin-top: var(--v-4); font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+  .reviews__meta b { color: var(--v-ink); font-weight: 600; }
+  @media (max-width: 860px) { .reviews__list { grid-template-columns: 1fr; } .reviews__head { grid-template-columns: 1fr; align-items: start; margin-bottom: var(--v-6); } }
+
+  /* ---- акт 6 · запись (финал) ------------------------------------------------------ */
+  .close { height: 100%; display: grid; grid-template-rows: 1fr auto; padding: 0 var(--v-gutter); }
+  .close__inner { align-self: center; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: var(--v-8); align-items: end; padding-top: var(--v-9); }
+  .close__inner p { margin-top: var(--v-5); color: var(--v-ink-soft); max-width: 38ch; text-wrap: pretty; }
+  .close__btns { margin-top: var(--v-6); display: flex; flex-wrap: wrap; gap: var(--v-3); }
+  .close__meta { display: grid; gap: var(--v-3); color: var(--v-ink-soft); font-size: var(--v-t-sm); }
+  .close__tel { font-family: var(--v-font-display); font-size: var(--v-t-xl); text-decoration: none; color: var(--v-ink); display: inline-block; padding-block: .4em; margin-bottom: var(--v-1); }
+  .close__meta b { color: var(--v-ink); font-weight: 500; }
+  .close__meta a:not(.close__tel) { color: var(--v-ink); display: inline-block; padding-block: .25em; }
+  .foot { display: flex; justify-content: space-between; gap: var(--v-4); flex-wrap: wrap; padding: var(--v-6) 0; border-top: 1px solid var(--v-hair); font-size: var(--v-t-xs); color: var(--v-ink-soft); }
+  @media (max-width: 860px) { .close__inner { grid-template-columns: 1fr; gap: var(--v-6); padding-top: var(--v-8); } .close__tel { font-size: var(--v-t-lg); } }
+
+  /* ---- увеличение фото работы: нативный dialog --------------------------------------- */
+  .zoom { border: 0; padding: 0; margin: 0; background: transparent; max-width: none; max-height: none; width: 100vw; height: 100svh; inset: 0; color: var(--v-ink); }
+  .zoom[open] { display: grid; place-items: center; }
+  .zoom::backdrop { background: rgb(31 28 26 / .62); }
+  .zoom img { max-width: min(92vw, 40rem); max-height: 88svh; width: auto; height: auto; border-radius: var(--v-radius); box-shadow: var(--v-e2); background: var(--v-surface); cursor: zoom-out; }
+  .zoom__close { position: fixed; top: max(var(--v-4), env(safe-area-inset-top)); right: var(--v-gutter); width: 2.75rem; height: 2.75rem; border-radius: 50%; background: var(--v-surface); color: var(--v-ink); box-shadow: var(--v-e1); font-size: 1.4rem; line-height: 1; display: grid; place-items: center; }
+</style>
+<link rel="stylesheet" href="kino.css">
+</head>
+<body>
+<div class="v-page">
+<span data-v-progress></span>
+<header class="bar"><a class="bar__mark" href="#raboty"><i aria-hidden="true"></i>Sun Studio</a><nav class="index" aria-label="Разделы сайта"><a href="#works">Работы</a><a href="#prices" data-open-prices>Цены</a></nav><a href="#contacts" class="v-btn">Записаться</a></header>
+<main>
+<section data-v-act="pan" data-v-span="3.3" id="raboty" aria-label="Работы">
+      <div data-v-stage>
+        <div class="pointer" aria-hidden="true">
+          <span class="pointer__num"><span id="ptr-n">01</span><i> / 05</i></span>
+          <span class="pointer__line"><b></b><s></s></span>
+          <span class="pointer__name" id="ptr-name">Фото 1</span>
+        </div>
+
+        <div class="gal">
+          <div class="gal__rail" data-v-pan="0.02">
+            <div class="gal__intro" data-v-cue="0 1 0 0">
+              <span class="v-label">Набережные Челны</span>
+<h1 class="v-display nd nd--xl sun-heading"><span class="sun-heading__brand">Sun Studio</span> <span class="sun-heading__service">— студия маникюра и педикюра</span></h1>
+<div class="cta"><a class="v-btn" href="#contacts">Записаться</a><a class="v-btn v-btn--ghost" href="#prices" data-open-prices>Цены</a></div>
+</div>
+
+            <figure class="work" data-work="Фото 1"><a class="work__card" href="assets/gallery/01.webp" data-zoom data-v-tilt="5"><img src="assets/gallery/01-thumb.webp" alt="Работа Sun Studio, фото 1" width="520" height="620" decoding="async"></a></figure>
+
+            <figure class="work" data-work="Фото 2"><a class="work__card" href="assets/gallery/02.webp" data-zoom data-v-tilt="5"><img src="assets/gallery/02-thumb.webp" alt="Работа Sun Studio, фото 2" width="520" height="620" decoding="async"></a></figure>
+
+            <figure class="work" data-work="Фото 3"><a class="work__card" href="assets/gallery/03.webp" data-zoom data-v-tilt="5"><img src="assets/gallery/03-thumb.webp" alt="Работа Sun Studio, фото 3" width="520" height="620" decoding="async"></a></figure>
+
+            <figure class="work" data-work="Фото 4"><a class="work__card" href="assets/gallery/04.webp" data-zoom data-v-tilt="5"><img src="assets/gallery/04-thumb.webp" alt="Работа Sun Studio, фото 4" width="520" height="620" decoding="async"></a></figure>
+
+            <figure class="work" data-work="Фото 5"><a class="work__card" href="assets/gallery/05.webp" data-zoom data-v-tilt="5"><img src="assets/gallery/05-thumb.webp" alt="Работа Sun Studio, фото 5" width="520" height="620" decoding="async"></a></figure>
+          </div>
+        </div>
+      </div>
+    </section>
+<section class="s-section" id="works"><header class="s-section__head"><h2>Работы студии</h2></header><div data-carousel class="ks-carousel"><div class="ks-carousel-bar"><div class="ks-controls"><button type="button" data-prev aria-label="Листать назад">←</button><button type="button" data-next aria-label="Листать вперёд">→</button></div></div><ul class="ks-track" tabindex="0" aria-label="Фотографии Sun Studio"><li><button class="ks-photo" type="button" data-zoom="assets/gallery/01.webp" aria-label="Увеличить фото 1"><img src="assets/gallery/01-thumb.webp" alt="" width="520" height="620" loading="eager" decoding="async"><span class="sun-sr">Фото 1</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/02.webp" aria-label="Увеличить фото 2"><img src="assets/gallery/02-thumb.webp" alt="" width="520" height="620" loading="eager" decoding="async"><span class="sun-sr">Фото 2</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/03.webp" aria-label="Увеличить фото 3"><img src="assets/gallery/03-thumb.webp" alt="" width="520" height="620" loading="eager" decoding="async"><span class="sun-sr">Фото 3</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/04.webp" aria-label="Увеличить фото 4"><img src="assets/gallery/04-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 4</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/05.webp" aria-label="Увеличить фото 5"><img src="assets/gallery/05-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 5</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/06.webp" aria-label="Увеличить фото 6"><img src="assets/gallery/06-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 6</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/07.webp" aria-label="Увеличить фото 7"><img src="assets/gallery/07-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 7</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/08.webp" aria-label="Увеличить фото 8"><img src="assets/gallery/08-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 8</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/09.webp" aria-label="Увеличить фото 9"><img src="assets/gallery/09-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 9</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/10.webp" aria-label="Увеличить фото 10"><img src="assets/gallery/10-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 10</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/11.webp" aria-label="Увеличить фото 11"><img src="assets/gallery/11-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 11</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/12.webp" aria-label="Увеличить фото 12"><img src="assets/gallery/12-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 12</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/13.webp" aria-label="Увеличить фото 13"><img src="assets/gallery/13-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 13</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/14.webp" aria-label="Увеличить фото 14"><img src="assets/gallery/14-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 14</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/15.webp" aria-label="Увеличить фото 15"><img src="assets/gallery/15-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 15</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/16.webp" aria-label="Увеличить фото 16"><img src="assets/gallery/16-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 16</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/17.webp" aria-label="Увеличить фото 17"><img src="assets/gallery/17-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 17</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/18.webp" aria-label="Увеличить фото 18"><img src="assets/gallery/18-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 18</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/19.webp" aria-label="Увеличить фото 19"><img src="assets/gallery/19-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 19</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/20.webp" aria-label="Увеличить фото 20"><img src="assets/gallery/20-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 20</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/21.webp" aria-label="Увеличить фото 21"><img src="assets/gallery/21-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 21</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/22.webp" aria-label="Увеличить фото 22"><img src="assets/gallery/22-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 22</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/23.webp" aria-label="Увеличить фото 23"><img src="assets/gallery/23-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 23</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/24.webp" aria-label="Увеличить фото 24"><img src="assets/gallery/24-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 24</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/25.webp" aria-label="Увеличить фото 25"><img src="assets/gallery/25-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 25</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/26.webp" aria-label="Увеличить фото 26"><img src="assets/gallery/26-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 26</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/27.webp" aria-label="Увеличить фото 27"><img src="assets/gallery/27-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 27</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/28.webp" aria-label="Увеличить фото 28"><img src="assets/gallery/28-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 28</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/29.webp" aria-label="Увеличить фото 29"><img src="assets/gallery/29-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 29</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/30.webp" aria-label="Увеличить фото 30"><img src="assets/gallery/30-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 30</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/31.webp" aria-label="Увеличить фото 31"><img src="assets/gallery/31-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 31</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/32.webp" aria-label="Увеличить фото 32"><img src="assets/gallery/32-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 32</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/33.webp" aria-label="Увеличить фото 33"><img src="assets/gallery/33-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 33</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/34.webp" aria-label="Увеличить фото 34"><img src="assets/gallery/34-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 34</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/35.webp" aria-label="Увеличить фото 35"><img src="assets/gallery/35-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 35</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/36.webp" aria-label="Увеличить фото 36"><img src="assets/gallery/36-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 36</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/37.webp" aria-label="Увеличить фото 37"><img src="assets/gallery/37-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 37</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/38.webp" aria-label="Увеличить фото 38"><img src="assets/gallery/38-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 38</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/39.webp" aria-label="Увеличить фото 39"><img src="assets/gallery/39-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 39</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/40.webp" aria-label="Увеличить фото 40"><img src="assets/gallery/40-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 40</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/41.webp" aria-label="Увеличить фото 41"><img src="assets/gallery/41-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 41</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/42.webp" aria-label="Увеличить фото 42"><img src="assets/gallery/42-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 42</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/43.webp" aria-label="Увеличить фото 43"><img src="assets/gallery/43-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 43</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/44.webp" aria-label="Увеличить фото 44"><img src="assets/gallery/44-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 44</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/45.webp" aria-label="Увеличить фото 45"><img src="assets/gallery/45-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 45</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/46.webp" aria-label="Увеличить фото 46"><img src="assets/gallery/46-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 46</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/47.webp" aria-label="Увеличить фото 47"><img src="assets/gallery/47-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 47</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/48.webp" aria-label="Увеличить фото 48"><img src="assets/gallery/48-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 48</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/49.webp" aria-label="Увеличить фото 49"><img src="assets/gallery/49-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 49</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/50.webp" aria-label="Увеличить фото 50"><img src="assets/gallery/50-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 50</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/51.webp" aria-label="Увеличить фото 51"><img src="assets/gallery/51-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 51</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/52.webp" aria-label="Увеличить фото 52"><img src="assets/gallery/52-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 52</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/53.webp" aria-label="Увеличить фото 53"><img src="assets/gallery/53-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 53</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/54.webp" aria-label="Увеличить фото 54"><img src="assets/gallery/54-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 54</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/55.webp" aria-label="Увеличить фото 55"><img src="assets/gallery/55-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 55</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/56.webp" aria-label="Увеличить фото 56"><img src="assets/gallery/56-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 56</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/57.webp" aria-label="Увеличить фото 57"><img src="assets/gallery/57-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 57</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/58.webp" aria-label="Увеличить фото 58"><img src="assets/gallery/58-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 58</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/59.webp" aria-label="Увеличить фото 59"><img src="assets/gallery/59-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 59</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/60.webp" aria-label="Увеличить фото 60"><img src="assets/gallery/60-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 60</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/61.webp" aria-label="Увеличить фото 61"><img src="assets/gallery/61-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 61</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/62.webp" aria-label="Увеличить фото 62"><img src="assets/gallery/62-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 62</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/63.webp" aria-label="Увеличить фото 63"><img src="assets/gallery/63-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 63</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/64.webp" aria-label="Увеличить фото 64"><img src="assets/gallery/64-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 64</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/65.webp" aria-label="Увеличить фото 65"><img src="assets/gallery/65-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 65</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/66.webp" aria-label="Увеличить фото 66"><img src="assets/gallery/66-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 66</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/67.webp" aria-label="Увеличить фото 67"><img src="assets/gallery/67-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 67</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/68.webp" aria-label="Увеличить фото 68"><img src="assets/gallery/68-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 68</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/69.webp" aria-label="Увеличить фото 69"><img src="assets/gallery/69-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 69</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/70.webp" aria-label="Увеличить фото 70"><img src="assets/gallery/70-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 70</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/71.webp" aria-label="Увеличить фото 71"><img src="assets/gallery/71-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 71</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/72.webp" aria-label="Увеличить фото 72"><img src="assets/gallery/72-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 72</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/73.webp" aria-label="Увеличить фото 73"><img src="assets/gallery/73-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 73</span></button></li>
+<li><button class="ks-photo" type="button" data-zoom="assets/gallery/74.webp" aria-label="Увеличить фото 74"><img src="assets/gallery/74-thumb.webp" alt="" width="520" height="620" loading="lazy" decoding="async"><span class="sun-sr">Фото 74</span></button></li></ul></div></section>
+<section class="s-section s-final" id="contacts">
+    <header class="s-section__head"><h2>Как нас найти</h2></header>
+<article class="s-contacts sun-branch" id="complex-9-41" aria-labelledby="complex-title">
+  <div><h3 id="complex-title">9-й комплекс, 41</h3><p>Набережные Челны<br><a href="tel:+79274568086">+7 927 456-80-86</a></p><div class="sun-buttons"><a class="s-btn" href="https://n939189.yclients.com/company/868274/personal/select-master?o=">Онлайн-запись</a><a class="s-btn s-btn--ghost" href="https://2gis.ru/nabchelny/geo/4082022817476843">Открыть в 2ГИС ↗</a></div><div class="sun-buttons sun-messengers" role="group" aria-label="Запись через мессенджеры"><a class="s-btn s-btn--ghost" href="https://max.ru/u/f9LHodD0cOIrmmbiwYSptSQpMcEZY1pIDIT6RAFC8-QRvjjZJxpsCvwp93Q">MAX</a><a class="s-btn s-btn--ghost" href="https://wa.me/79274568086">WhatsApp</a><a class="s-btn s-btn--ghost" href="https://t.me/%2B79274568086">Telegram</a></div></div>
+  <a class="sun-branch__photo" href="assets/complex-9-41.webp" aria-label="Увеличить фото входа"><img src="assets/complex-9-41.webp" alt="Вход в Sun Studio по адресу 9-й комплекс, 41" width="540" height="701" loading="lazy"></a>
+</article>
+<article class="s-contacts sun-branch" id="suyumbike" aria-labelledby="suyumbike-title">
+  <div><h3 id="suyumbike-title">проспект Сююмбике, 21</h3><p>Набережные Челны<br><a href="tel:+79003279292">+7 900 327-92-92</a></p><div class="sun-buttons"><a class="s-btn" href="https://n939189.yclients.com/company/868274/personal/select-master?o=">Онлайн-запись</a><a class="s-btn s-btn--ghost" href="https://2gis.ru/nabchelny/geo/70030076139863321">Открыть в 2ГИС ↗</a></div><div class="sun-buttons sun-messengers" role="group" aria-label="Запись через мессенджеры"><a class="s-btn s-btn--ghost" href="https://max.ru/u/f9LHodD0cOLzcwx2AozHlivWRHoPrMnVPntO7S3WCtIE1PekKJ7VoNGwVPc">MAX</a><a class="s-btn s-btn--ghost" href="https://wa.me/79003279292">WhatsApp · 900</a><a class="s-btn s-btn--ghost" href="https://wa.me/79274568086">WhatsApp · 927</a><a class="s-btn s-btn--ghost" href="https://t.me/%2B79003279292">Telegram</a></div></div>
+  <a class="sun-branch__photo" href="assets/suyumbike-21.webp" aria-label="Увеличить фото входа"><img src="assets/suyumbike-21.webp" alt="Вход со стороны проспекта Сююмбике, 21" width="425" height="735" loading="lazy"></a>
+</article>
+</section>
+</main>
+<footer class="s-foot"><p>Sun Studio · Набережные Челны</p><p>Студия маникюра и педикюра</p></footer>
+<dialog id="prices" class="sun-prices" aria-labelledby="price-title"><button class="sun-close" aria-label="Закрыть цены" type="button" autofocus>×</button>
+    <header class="s-section__head"><h2 id="price-title">Цены Sun Studio</h2><p>Филиал 9-й комплекс, 41</p></header>
+    <div class="s-board"><div class="s-board__group">
+      <h3 class="s-board__title">Маникюр с покрытием</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Премиум-мастер</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 2 800 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Топ-мастер</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 2 600 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Старший мастер</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 2 300 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Мастер</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 2 100 ₽</span></li>
+      </ul>
+    </div>
+<div class="s-board__group">
+      <h3 class="s-board__title">Японский маникюр</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Премиум или топ-мастер</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 300 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Старший мастер</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 100 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Мастер</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">1 900 ₽</span></li>
+      </ul>
+    </div>
+<div class="s-board__group">
+      <h3 class="s-board__title">Маникюр без покрытия</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Премиум или топ-мастер</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">1 900 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Старший мастер</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">1 700 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Мастер</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">1 500 ₽</span></li>
+      </ul>
+    </div>
+<div class="s-board__group">
+      <h3 class="s-board__title">Педикюр</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Полный с однотонным покрытием</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">3 100 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Частичный с однотонным покрытием</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 800 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Частичный без покрытия</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 000 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Полный без покрытия</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 400 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Полный мужской</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">3 100 ₽</span></li>
+      </ul>
+    </div>
+<div class="s-board__group">
+      <h3 class="s-board__title">Моделирование ногтей</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Наращивание с однотонным покрытием</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 3 500 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Коррекция наращивания</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 3 100 ₽</span></li>
+      </ul>
+    </div>
+<div class="s-board__group">
+      <h3 class="s-board__title">Дополнительные услуги</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Снятие при последующем покрытии</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">Бесплатно</span></li>
+        <li class="s-board__row"><span class="s-board__name">Укрепление длинных ногтей, коррекция архитектуры, достраивание углов</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 200 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Наращивание одного ногтя</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">200 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Снятие</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">700 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Ремонт или донаращивание уголка</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">300 ₽</span></li>
+      </ul>
+    </div>
+<div class="s-board__group">
+      <h3 class="s-board__title">Дизайн</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Слайдер-дизайн</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">100 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Инкрустация стразами Swarovski, один ноготь</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 50 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Стемпинг на всех ногтях</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 600 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Френч</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">500 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Втирка</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">500 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Кошачий глаз</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">200 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Стемпинг на одном ногте</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 100 ₽</span></li>
+      </ul>
+    </div>
+<div class="s-board__group">
+      <h3 class="s-board__title">Брови и ресницы</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Оформление и окрашивание бровей</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">1 600 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Долговременная укладка, оформление и окрашивание бровей</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 200 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Долговременная укладка и оформление или окрашивание бровей</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">1 900 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Оформление бровей</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">900 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Окрашивание ресниц</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">800 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Ламинирование ресниц</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 300 ₽</span></li>
+      </ul>
+    </div>
+<div class="s-board__group">
+      <h3 class="s-board__title">Наращивание ресниц</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Классическое LED-наращивание ресниц</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 800 ₽</span></li>
+      </ul>
+    </div>
+<div class="s-board__group">
+      <h3 class="s-board__title">Мужской маникюр и педикюр</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Мужской маникюр</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 1 500 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Полный мужской педикюр</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">3 100 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Мужской педикюр Golden Trace</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">3 600 ₽</span></li>
+      </ul>
+    </div></div>
+
+  <p class="s-note">Прайс обновлён в 2ГИС 1 июня 2026. <a href="https://2gis.ru/nabchelny/firm/70000001036073175/tab/prices">Проверить цены в 2ГИС ↗</a></p></dialog>
+<dialog class="ks-lightbox" aria-label="Просмотр фотографии"><button type="button" class="ks-close" aria-label="Закрыть фото" autofocus>×</button><button type="button" class="ks-light-prev" aria-label="Предыдущее фото">←</button><figure><img alt=""><figcaption aria-live="polite"></figcaption></figure><button type="button" class="ks-light-next" aria-label="Следующее фото">→</button></dialog>
+<dialog class="zoom" id="zoom" aria-label="Просмотр работы"><button class="zoom__close" type="button" aria-label="Закрыть фото">×</button><img id="zoom-img" alt=""></dialog>
+</div>
+<script src="vibe.js"></script>
+<script>
+  (function () {
+    var act = document.getElementById('raboty');
+    var stage = act.querySelector('[data-v-stage]');
+    var intro = act.querySelector('.gal__intro');
+    var ptr = act.querySelector('.pointer');
+    var works = Array.prototype.slice.call(act.querySelectorAll('.work'));
+    var num = document.getElementById('ptr-n'), name = document.getElementById('ptr-name');
+
+    // Тач: движок делает сцену горизонтальной прокруткой пальцем. Вводную карточку
+    // и указатель выносим над ленту, чтобы первый экран был заголовок + цена + кнопка,
+    // а лента начиналась с работы 01 целиком.
+    if (window.matchMedia('(pointer: coarse)').matches) {
+      act.insertBefore(intro, stage);
+      act.insertBefore(ptr, stage);
+      act.classList.add('gal--touch');
+    }
+
+    Vibe.mount(document.querySelector('.v-page'));
+
+    // Фирменный ход: линия-указатель над лентой. Номер и техника работы, что сейчас
+    // в центре; у неё подпись полной плотности (класс is-near). Заполнение линии –
+    // --gal-p на указателе: на десктопе это --v-p акта, на тач – положение ленты.
+    var last = -1;
+    function set(best, p) {
+      ptr.style.setProperty('--gal-p', p.toFixed(4));
+      if (best !== last) {
+        last = best;
+        works.forEach(function (w, i) { w.classList.toggle('is-near', i === best); });
+        num.textContent = String(best + 1).padStart(2, '0');
+        name.textContent = works[best].getAttribute('data-work');
+      }
+    }
+    function nearest(cx) {
+      var best = 0, bd = Infinity;
+      works.forEach(function (w, i) {
+        var b = w.getBoundingClientRect(), d = Math.abs(b.left + b.width / 2 - cx);
+        if (d < bd) { bd = d; best = i; }
+      });
+      return best;
+    }
+    if (Vibe.coarse) {
+      var onScroll = function () {
+        var max = stage.scrollWidth - stage.clientWidth, x = stage.scrollLeft;
+        // текущая – карточка у точки снапа (левый край + отступ), а не у центра экрана:
+        // на планшете видны две карточки сразу, центр между ними неоднозначен
+        var r = stage.getBoundingClientRect();
+        var pad = parseFloat(getComputedStyle(stage).scrollPaddingInlineStart) || parseFloat(getComputedStyle(stage).scrollPaddingLeft) || 0;
+        var best = nearest(r.left + pad + works[0].getBoundingClientRect().width / 2);
+        if (x < 4) best = 0;
+        if (max - x < 4) best = works.length - 1;
+        set(best, max > 0 ? x / max : 0);
+      };
+      stage.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('resize', onScroll);
+      onScroll();
+    } else {
+      var live = false, lastP = -1;
+      var tick = function () {
+        var p = parseFloat(getComputedStyle(act).getPropertyValue('--v-p')) || 0;
+        if (p !== lastP) {
+          lastP = p;
+          var best = nearest(window.innerWidth / 2);
+          if (p < 0.03) best = 0;                      // при загрузке всегда «01 / 05»
+          if (p > 0.97) best = works.length - 1;       // в конце хода – последняя работа
+          set(best, p);
+        }
+        if (live) requestAnimationFrame(tick);
+      };
+      new IntersectionObserver(function (es) { live = es[0].isIntersecting; if (live) tick(); }).observe(act);
+      tick();
+    }
+
+    // Тап или клик по работе – фото крупно в нативном dialog. Без JS ссылка открывает файл.
+    var dlg = document.getElementById('zoom'), big = document.getElementById('zoom-img');
+    if (dlg && typeof dlg.showModal === 'function') {
+      Array.prototype.forEach.call(act.querySelectorAll('[data-zoom]'), function (a) {
+        a.addEventListener('click', function (e) {
+          e.preventDefault();
+          var img = a.querySelector('img');
+          big.src = a.getAttribute('href'); big.alt = img ? img.alt : '';
+          dlg.showModal();
+        });
+      });
+      dlg.addEventListener('click', function () { dlg.close(); });
+      dlg.addEventListener('close', function () { big.removeAttribute('src'); });
+    }
+  })();
+</script>
+
+<script src="galleries.js" defer></script>
+<script src="sun.js" defer></script>
+</body>
+</html>

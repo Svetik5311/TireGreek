@@ -1,0 +1,33 @@
+.sun-actions h2 { margin: 0; }
+.sun-actions p { margin: 12px 0 20px; }
+.sun-buttons { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
+.sun-map { margin-top: 18px; }
+.sun-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.ks-photo img { aspect-ratio: 5 / 6; }
+.ks-carousel-bar { margin-top: -40px; }
+.sun-prices { width: min(780px, calc(100% - 24px)); max-height: 88dvh; padding: clamp(16px,4vw,36px); border: 1px solid var(--c-line, #e5dcd3); border-radius: 18px; background: var(--c-paper,#fff); color: var(--c-ink,#211e1d); }
+.sun-prices::backdrop { background: #171310bb; }
+.sun-prices .s-section__head { margin-top: 14px; padding-right: 38px; }
+.sun-prices .s-board { grid-template-columns: 1fr; }
+.sun-close { position: sticky; top: 0; float: right; z-index: 1; border: 1px solid #ded7d0; background: white; border-radius: 50%; width: 42px; height: 42px; font: inherit; font-size: 24px; cursor: pointer; }
+body:has(dialog[open]) { overflow: hidden; }
+@media (max-width:480px) { .ks-carousel-bar { margin-top: 0; } .s-dock .s-btn { min-width: 0; padding-inline: 10px; } }
+.ks-photo { position: relative; }
+
+.sun-branch { margin-top: 24px; align-items: center; }
+.sun-branch h3 { margin: 0; font-size: clamp(1.35rem, 3vw, 2rem); }
+.sun-branch p { margin: 6px 0 16px; }
+.sun-branch__photo { display: block; width: min(100%, 210px); cursor: zoom-in; }
+.sun-branch__photo img { display: block; width: 100%; height: auto; border-radius: 12px; }
+.sun-heading__brand {
+  display: block;
+  color: var(--c-accent-deep, #a8432d);
+  font-size: clamp(2.8rem, 6.5vw, 5.75rem);
+  line-height: 1.03;
+  margin-bottom: .18em;
+}
+.sun-heading__service {
+  display: block;
+  font-size: clamp(1.65rem, 3.5vw, 3rem);
+  line-height: 1.12;
+}
