@@ -1,0 +1,28 @@
+.bar .index { margin-inline: auto; }
+.bar + main { padding-top: 0; }
+#works, #contacts { scroll-margin-top: 74px; }
+#raboty .sun-heading { line-height: 1; }
+#raboty .sun-heading__brand { font-size: clamp(2.5rem, 5.2vw, 5rem); }
+#raboty .sun-heading__service { font-size: clamp(1.4rem, 2.75vw, 2.7rem); }
+#raboty .gal__intro { padding-bottom: 1rem; }
+#raboty .work__card img { aspect-ratio: 5 / 6; object-fit: cover; }
+#zoom { max-width: min(94vw, 920px); max-height: 92dvh; padding: 12px; background: #211e1b; color: #fff; border: 0; border-radius: 14px; }
+#zoom img { display: block; max-width: 100%; max-height: 84dvh; object-fit: contain; }
+#zoom .zoom__close { position: absolute; top: 6px; right: 6px; width: 40px; height: 40px; border-radius: 50%; border: 0; font-size: 24px; cursor: pointer; }
+@media (max-width: 520px) {
+  .bar { gap: 10px; }
+  .bar .index { gap: 10px; }
+  .bar .v-btn { padding-inline: 11px; min-width: 0; }
+}
+.v-page #raboty.gal--touch { height: auto; padding-top: 88px; }
+.v-page #raboty.gal--touch [data-v-stage] { position: static; height: auto; overflow-x: auto; }
+#raboty.gal--touch .gal__intro { width: 100%; padding: 0 var(--v-gutter); }
+#raboty.gal--touch .gal__intro .v-btn { margin-top: 0; }
+#raboty.gal--touch .cta { margin-top: 20px; }
+#raboty.gal--touch .pointer { position: static; }
+.v-page .sun-buttons a.s-btn:not(.s-btn--ghost) { color: var(--c-accent-ink); }
+.v-page .ks-controls button, .v-page .ks-lightbox button, .v-page .sun-close, .v-page #zoom .zoom__close {
+  background: #fff;
+  color: #211e1b;
+  border: 1px solid #ded7d0;
+}
