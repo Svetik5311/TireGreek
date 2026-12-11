@@ -1,0 +1,24 @@
+.din-book { align-self: center; }
+.din-book-card { background: var(--c-paper, #fff); border: 1px solid var(--c-line, #e5d8d0); border-radius: 22px; padding: clamp(24px, 4vw, 46px); }
+.din-book-card h2 { margin-top: 0; }
+.din-book-card p { margin: 0 0 1.4rem; }
+.din-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.din-prices summary { list-style: none; cursor: pointer; width: fit-content; }
+.din-prices summary::-webkit-details-marker { display: none; }
+.din-prices summary::after { content: '+'; margin-left: .75em; }
+.din-prices[open] summary::after { content: '−'; }
+.din-price-body { margin-top: 26px; }
+.din-sr { position: absolute; width: 1px; height: 1px; padding: 0 !important; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.din-map { margin-top: 1rem; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+@media (max-width: 560px) {
+  .s-board__row { grid-template-columns: minmax(0, 1fr) auto; gap: 10px; }
+  .s-board__dots { display: none; }
+}
+
+.ks-photo { position: relative; }
+.din-location { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 16px; margin-top: 24px; }
+.din-location figure { margin: 0; }
+.din-location img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 14px; }
+.din-location figcaption { margin-top: .5em; }
+.din-title-brand { color: var(--c-accent-deep); font-weight: 700; }
