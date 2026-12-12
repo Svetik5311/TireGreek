@@ -1,0 +1,1 @@
+Vibe.mount(document.querySelector('.v-page'));
