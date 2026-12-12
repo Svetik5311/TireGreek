@@ -1,0 +1,29 @@
+html{scroll-behavior:auto}
+.v-page main{margin:0;max-width:none;padding:0}
+.v-page .s-section{width:min(1120px,90vw);margin-inline:auto;padding-block:clamp(36px,6vw,92px)}
+.v-page .s-section h2{font:400 clamp(28px,4vw,54px)/1.1 'Tenor Sans';margin-bottom:18px}
+.v-page .bar__mark,.v-page h1,.rank{color:#85203e}
+.v-page .work__card img{aspect-ratio:3/4}
+.gal__intro .motto{font-size:clamp(20px,1.7vw,27px)}
+.rank{font-size:14px}
+.v-page .actions{gap:8px;margin:22px 0 16px}
+.v-page .actions .s-btn{font-size:14px;padding:13px 16px}
+.gal__intro .actions a{width:100%}
+.gal__intro .actions button{flex:1}
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:7vw;align-items:center}
+.feature p{margin:20px 0}
+.feature .v-label{display:block;margin-bottom:22px;color:#85203e}
+.feature img{max-height:65vh}
+#zapis [data-v-stage]{display:grid;place-items:center}
+#zapis .s-section{padding-block:20px}
+.v-page .gal--touch .gal__intro p{display:block;margin-top:8px}
+.v-page .gal--touch .gal__intro .v-label{margin-bottom:10px}
+@media(max-width:760px){.feature{display:flex;flex-direction:column;align-items:stretch}.feature img{aspect-ratio:5/4}.v-page .bar .v-btn{font-size:12px;padding:10px}.v-page .bar__mark{font-size:15px}.v-page .bar{gap:6px}.v-page .gallery h2{font-size:23px;margin:0}.v-page .gal__intro .actions{margin:14px 0 8px}.v-page .gal__intro .motto{margin:8px 0}.v-page .gal__intro h1{font-size:clamp(26px,8vw,36px)}}
+.v-page .s-btn:not(.s-btn--ghost){background:#85203e;color:#fff;border:1px solid #85203e}
+.v-page .s-btn--ghost,.v-page .line button{border:1px solid #85203e55;color:#71203a;background:#fbf6f4}
+.v-page .line button{border-radius:50%;font-size:22px}
+.v-page .outside .line button{border-radius:28px;font-size:15px}
+.v-page .s-btn:hover{background:#622039;color:white}
+.v-page .bar__mark i{background:#85203e}
+@media(max-width:700px){.v-page .bar__mark{display:none}.v-page .index{margin:0}.v-page .bar{justify-content:space-between}}
+@media(max-width:370px){.v-page .index a[href="#master"]{display:none}}
